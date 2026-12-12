@@ -35,7 +35,7 @@ dependencies {
     implementation 'org.flywaydb:flyway-mysql:9.22.0'
     implementation 'io.swagger:swagger-annotations:1.6.11'
     implementation 'javax.validation:validation-api:2.0.1.Final'
-    implementation 'org.modelmapper:modelmapper:3.1.1'
+    implementation 'org.modelmapper:modelmapper:3.2.8'
     implementation 'io.minio:minio:8.2.2'
     implementation 'commons-io:commons-io:2.15.0'
     implementation 'software.amazon.awssdk:s3'
